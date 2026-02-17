@@ -1,4 +1,3 @@
-
 # 🎮 Tic‑Tac‑Toe (Drei gewinnt)
 
 Ein klassisches Tic‑Tac‑Toe‑Spiel für die Konsole – mit einem menschlichen Spieler gegen eine einfache, aber solide KI.
@@ -38,11 +37,9 @@ Stelle sicher, dass du Python 3 installiert hast.
 
 Im Projektordner:
 
----
 ```bash
 python main.py
----
----
+```
 
 ## 🧠 Spielprinzip
 
